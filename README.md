@@ -1,1 +1,1 @@
-https://loginindex.vercel.app/?
+https://loginindex.vercel.app/
